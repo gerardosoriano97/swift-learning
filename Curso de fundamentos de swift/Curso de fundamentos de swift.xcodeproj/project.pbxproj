@@ -1,0 +1,95 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		066664932E1A5D6800A99C8A /* Conjuntos.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = Conjuntos.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+		066664942E1B1B7400A99C8A /* Diccionarios.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = Diccionarios.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+		066664952E1B248600A99C8A /* Recorridos.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = Recorridos.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+		066664962E1B267400A99C8A /* RecorridosFor.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = RecorridosFor.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+		066664972E1E401700A99C8A /* Ejercicio.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = Ejercicio.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+		06A78D282E1997BD00093941 /* Condicionales.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = Condicionales.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+		06A78D292E1A097D00093941 /* Funciones.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = Funciones.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+		06A78D2A2E1A4C9E00093941 /* Opcionales.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = Opcionales.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+		06A78D2B2E1A4FBD00093941 /* Arreglos.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = Arreglos.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+		06B5C3B42E19919E0064AC9A /* Variables.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = Variables.playground; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		06B5C3AD2E19917E0064AC9A = {
+			isa = PBXGroup;
+			children = (
+				066664972E1E401700A99C8A /* Ejercicio.playground */,
+				066664962E1B267400A99C8A /* RecorridosFor.playground */,
+				066664952E1B248600A99C8A /* Recorridos.playground */,
+				066664942E1B1B7400A99C8A /* Diccionarios.playground */,
+				066664932E1A5D6800A99C8A /* Conjuntos.playground */,
+				06A78D2B2E1A4FBD00093941 /* Arreglos.playground */,
+				06A78D2A2E1A4C9E00093941 /* Opcionales.playground */,
+				06A78D292E1A097D00093941 /* Funciones.playground */,
+				06A78D282E1997BD00093941 /* Condicionales.playground */,
+				06B5C3B42E19919E0064AC9A /* Variables.playground */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXProject section */
+		06B5C3AE2E19917E0064AC9A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1640;
+			};
+			buildConfigurationList = 06B5C3B12E19917E0064AC9A /* Build configuration list for PBXProject "Curso de fundamentos de swift" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 06B5C3AD2E19917E0064AC9A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		06B5C3B22E19917E0064AC9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 8THJCNCZMV;
+			};
+			name = Debug;
+		};
+		06B5C3B32E19917E0064AC9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 8THJCNCZMV;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		06B5C3B12E19917E0064AC9A /* Build configuration list for PBXProject "Curso de fundamentos de swift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				06B5C3B22E19917E0064AC9A /* Debug */,
+				06B5C3B32E19917E0064AC9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 06B5C3AE2E19917E0064AC9A /* Project object */;
+}

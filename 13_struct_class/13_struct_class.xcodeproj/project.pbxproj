@@ -1,0 +1,77 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		065241492E28D90000BD5E9D /* struct_class.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = struct_class.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		065241422E28D8CF00BD5E9D = {
+			isa = PBXGroup;
+			children = (
+				065241492E28D90000BD5E9D /* struct_class.swift */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXProject section */
+		065241432E28D8CF00BD5E9D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1640;
+			};
+			buildConfigurationList = 065241462E28D8CF00BD5E9D /* Build configuration list for PBXProject "13_struct_class" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 065241422E28D8CF00BD5E9D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		065241472E28D8CF00BD5E9D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 8THJCNCZMV;
+			};
+			name = Debug;
+		};
+		065241482E28D8CF00BD5E9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 8THJCNCZMV;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		065241462E28D8CF00BD5E9D /* Build configuration list for PBXProject "13_struct_class" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				065241472E28D8CF00BD5E9D /* Debug */,
+				065241482E28D8CF00BD5E9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 065241432E28D8CF00BD5E9D /* Project object */;
+}
